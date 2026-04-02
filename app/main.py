@@ -13,9 +13,9 @@ env_path = Path(__file__).parent.parent / ".env"
 load_dotenv(dotenv_path=env_path)
 
 print("[INFO] ENV PATH:", env_path)
-print("AI_PROVIDER:", os.getenv("AI_PROVIDER"))
-print("MODE:", os.getenv("MODE"), "paper")
-print("APP_MODE", os.getenv("APP_MODE", "once"))
+print("[INFO] AI_PROVIDER:", os.getenv("AI_PROVIDER", "gemini"))
+print("[INFO] MODE:", os.getenv("MODE", "paper"))
+print("[INFO] APP_MODE:", os.getenv("APP_MODE", "once"))
 
 def run_once():
   signal = get_signal()
